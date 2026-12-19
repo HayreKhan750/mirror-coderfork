@@ -287,7 +287,7 @@ require (
 	github.com/tidwall/gjson v1.20.7
 	github.com/u-root/u-root v0.14.0
 	github.com/unrolled/secure v1.17.0
-	github.com/valyala/fasthttp v1.77.0
+	github.com/valyala/fasthttp v1.82.0
 	github.com/wagslane/go-password-validator v0.3.0
 	github.com/zclconf/go-cty-yaml v1.2.0
 	go.nhat.io/otelsql v0.16.0
@@ -607,7 +607,7 @@ require (
 require (
 	github.com/coder/gpgkms v0.2.1 // indirect
 	github.com/go-openapi/swag/pools v0.29.2 // indirect
-	github.com/molecule-man/go-brrr v1.3.1 // indirect
+	github.com/molecule-man/go-brrr v1.3.2-0.20261101111244-7f3bd1ff320b // indirect
 	github.com/pandatix/go-abnf v0.5.5 // indirect
 	go.opentelemetry.io/otel/log v1.47.0 // indirect
 	golang.org/x/crypto/openpgp v0.1.0-deprecated // indirect
