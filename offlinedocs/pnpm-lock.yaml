@@ -33,8 +33,8 @@ importers:
         specifier: https://github.com/coder/docs-engine/releases/download/v0.1.2/coder-docs-ui-0.1.2.tgz
         version: https://github.com/coder/docs-engine/releases/download/v0.1.2/coder-docs-ui-0.1.2.tgz(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.5)(@types/mdast@4.0.4)(@types/mdx@2.0.14)(@types/react-dom@19.2.3(@types/react@19.2.17))(@types/react@19.2.17)(lucide-react@1.73.0(@types/react@19.2.17)(react@19.2.7))(next@16.4.5(@types/node@24.19.2)(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(react-dom@19.2.7(react@19.2.7))(react@19.2.7)(tailwindcss@4.3.3)(zod@4.6.6)
       '@fontsource-variable/geist':
-        specifier: 5.3.0
-        version: 5.3.0
+        specifier: 5.3.1
+        version: 5.3.1
       '@fontsource-variable/geist-mono':
         specifier: 5.3.0
         version: 5.3.0
@@ -125,23 +125,23 @@ packages:
         optional: true
 
   '@coder/docs-build@https://github.com/coder/docs-engine/releases/download/v0.1.2/coder-docs-build-0.1.2.tgz':
-    resolution: {integrity: sha512-Ghv+Kr4cfTVjt2GPueY0/hVdvUR3+9R/YozSFB8BzH3Njk5c2AeENeiNK+0d7P++z5pGhAka11zIrCfkxMnhow==, tarball: https://github.com/coder/docs-engine/releases/download/v0.1.2/coder-docs-build-0.1.2.tgz}
+    resolution: {tarball: https://github.com/coder/docs-engine/releases/download/v0.1.2/coder-docs-build-0.1.2.tgz}
     version: 0.1.2
     engines: {node: '>=22.12'}
 
   '@coder/docs-config@https://github.com/coder/docs-engine/releases/download/v0.1.2/coder-docs-config-0.1.2.tgz':
-    resolution: {integrity: sha512-J6Fr0fclqAwy26GW0Z3iJq93hBNWwPO01XdRoFO/2BenPPJPbleiWYdUnUKdq9Muiagc1NxRRYiPoM90eAYmYQ==, tarball: https://github.com/coder/docs-engine/releases/download/v0.1.2/coder-docs-config-0.1.2.tgz}
+    resolution: {tarball: https://github.com/coder/docs-engine/releases/download/v0.1.2/coder-docs-config-0.1.2.tgz}
     version: 0.1.2
     engines: {node: '>=22.12'}
 
   '@coder/docs-manifest@https://github.com/coder/docs-engine/releases/download/v0.1.2/coder-docs-manifest-0.1.2.tgz':
-    resolution: {integrity: sha512-zXAoGZBNQ+CQ6ksRs11Nt2UQqALdK6lldtdwN5obMmY41o035GMCuGtXIu/M+S1DGynyuOua+L3p5I7dNTk+Tw==, tarball: https://github.com/coder/docs-engine/releases/download/v0.1.2/coder-docs-manifest-0.1.2.tgz}
+    resolution: {tarball: https://github.com/coder/docs-engine/releases/download/v0.1.2/coder-docs-manifest-0.1.2.tgz}
     version: 0.1.2
     engines: {node: '>=22.12'}
     hasBin: true
 
   '@coder/docs-next@https://github.com/coder/docs-engine/releases/download/v0.1.2/coder-docs-next-0.1.2.tgz':
-    resolution: {integrity: sha512-1DGsmb9pcAiQjII+RaRbmEPhJK0Y45scsQib8VSzleM56TvjWnsuTIZPvUpjCnRkNMDx/5ixJwgrb5+5qy3aWw==, tarball: https://github.com/coder/docs-engine/releases/download/v0.1.2/coder-docs-next-0.1.2.tgz}
+    resolution: {tarball: https://github.com/coder/docs-engine/releases/download/v0.1.2/coder-docs-next-0.1.2.tgz}
     version: 0.1.2
     engines: {node: '>=22.12'}
     peerDependencies:
@@ -150,24 +150,24 @@ packages:
       react-dom: '>=19'
 
   '@coder/docs-sources@https://github.com/coder/docs-engine/releases/download/v0.1.2/coder-docs-sources-0.1.2.tgz':
-    resolution: {integrity: sha512-gR5VdLcQ1b0rnvSDHAoYdbiCgcVIInlHbHoxJf4nKod5oDfZ6luOPYiu398LLAG26/2BWbUnMoZKSi0oJfDSqg==, tarball: https://github.com/coder/docs-engine/releases/download/v0.1.2/coder-docs-sources-0.1.2.tgz}
+    resolution: {tarball: https://github.com/coder/docs-engine/releases/download/v0.1.2/coder-docs-sources-0.1.2.tgz}
     version: 0.1.2
     engines: {node: '>=22.12'}
 
   '@coder/docs-theme@https://github.com/coder/docs-engine/releases/download/v0.1.2/coder-docs-theme-0.1.2.tgz':
-    resolution: {integrity: sha512-hpVle9m08N625XHNxMrGKtc/rPSUHiI1zT82AZILbIIC/DJ6g0c0VsuFweBL1CIk9DYp8eDGGXd/RoVZWavMlQ==, tarball: https://github.com/coder/docs-engine/releases/download/v0.1.2/coder-docs-theme-0.1.2.tgz}
+    resolution: {tarball: https://github.com/coder/docs-engine/releases/download/v0.1.2/coder-docs-theme-0.1.2.tgz}
     version: 0.1.2
     engines: {node: '>=22.12'}
 
   '@coder/docs-transforms@https://github.com/coder/docs-engine/releases/download/v0.1.2/coder-docs-transforms-0.1.2.tgz':
-    resolution: {integrity: sha512-947sq4rZsVGs20PYTEFCIMxuYuzAn/2riGAlR15S3rD2t6W+6e9S8cnY9tDzEsbas27/1qPwcMoAgI70ytdDMA==, tarball: https://github.com/coder/docs-engine/releases/download/v0.1.2/coder-docs-transforms-0.1.2.tgz}
+    resolution: {tarball: https://github.com/coder/docs-engine/releases/download/v0.1.2/coder-docs-transforms-0.1.2.tgz}
     version: 0.1.2
     engines: {node: '>=22.12'}
     peerDependencies:
       fumadocs-mdx: '>=15'
 
   '@coder/docs-ui@https://github.com/coder/docs-engine/releases/download/v0.1.2/coder-docs-ui-0.1.2.tgz':
-    resolution: {integrity: sha512-ijLowBHIqs2TTrB1KZhUZmdi3rR2HcAa9Q3BPfOfx5+O7SIW3Dqp7nM/oWvjMVqQnbBCzTlcf+tpnHOsdXCXuQ==, tarball: https://github.com/coder/docs-engine/releases/download/v0.1.2/coder-docs-ui-0.1.2.tgz}
+    resolution: {tarball: https://github.com/coder/docs-engine/releases/download/v0.1.2/coder-docs-ui-0.1.2.tgz}
     version: 0.1.2
     engines: {node: '>=22.12'}
     peerDependencies:
@@ -354,8 +354,8 @@ packages:
   '@fontsource-variable/geist-mono@5.3.0':
     resolution: {integrity: sha512-vBbuwDEo9AkrqADMXOrlAR3DFcJi4/JxeuU43FoiQERnNwsfXNnvxvReZG02cQKmyk4DZkZdBZX3oTDvy2zBAw==}
 
-  '@fontsource-variable/geist@5.3.0':
-    resolution: {integrity: sha512-j0m+vLQuG5XAYoHtGCVu0spvlGreR3EzpECUVzkFmI1mTVnAO38l/NEPDCFgZ177JxzYJCLSmTQibIiYPilGrA==}
+  '@fontsource-variable/geist@5.3.1':
+    resolution: {integrity: sha512-s87HOQJ5W0CjbcUleorSPFCZHs/P8i/a3Pl/OWU6U0LAKJAY01HuwVe2JRshu0agZCQnuf8SYDZDp0RuBWN38w==}
 
   '@fuma-translate/react@1.0.2':
     resolution: {integrity: sha512-uOiOtBx3nRXR8Nu1GzBf1tApgF1FErDBTHxRIAQeyQdyOoZbrNRN6H4kDCWObY4qyGeGbHydG0DHzgeUgFDMIw==}
@@ -2621,6 +2621,7 @@ packages:
   yuku-core@0.19.0:
     resolution: {integrity: sha512-kYK9e1XdfirNhkipzW0wmMcSWcVF/CWnuugodfVYRCUwvoBefweL9HzB96OiKEhsx78V5WbUxbJqlizMX869Qg==}
     engines: {node: '>=14.18.0'}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   zbsearch@4.0.4:
     resolution: {integrity: sha512-uajYItKQcOP6f1z+XqzJSIx1jQPe7PbXajElh7r60KGc1MoSIn/hH9d++SvtkT78GXrZB4fah/e8Ts8jFh2CGw==}
@@ -2937,7 +2938,7 @@ snapshots:
 
   '@fontsource-variable/geist-mono@5.3.0': {}
 
-  '@fontsource-variable/geist@5.3.0': {}
+  '@fontsource-variable/geist@5.3.1': {}
 
   '@fuma-translate/react@1.0.2(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)':
     dependencies:
