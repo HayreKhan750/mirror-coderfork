@@ -164,7 +164,7 @@
 		"eslint-plugin-react-you-might-not-need-an-effect": "1.2.0",
 		"express": "4.22.3",
 		"fallow": "3.55.0",
-		"fallow-type-aware": "3.55.0",
+		"fallow-type-aware": "3.57.0",
 		"jest-canvas-mock": "2.5.2",
 		"jsdom": "27.2.0",
 		"knip": "5.71.0",
