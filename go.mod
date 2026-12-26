@@ -286,7 +286,7 @@ require (
 	github.com/swaggo/swag v1.16.6
 	github.com/tidwall/gjson v1.20.7
 	github.com/u-root/u-root v0.14.0
-	github.com/unrolled/secure v1.17.0
+	github.com/unrolled/secure v1.18.0
 	github.com/valyala/fasthttp v1.77.0
 	github.com/wagslane/go-password-validator v0.3.0
 	github.com/zclconf/go-cty-yaml v1.2.0
