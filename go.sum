@@ -329,8 +329,8 @@ github.com/coder/go-scim/pkg/v2 v2.0.0-20230221055123-1d63c1222136 h1:0RgB61LcNs
 github.com/coder/go-scim/pkg/v2 v2.0.0-20230221055123-1d63c1222136/go.mod h1:VkD1P761nykiq75dz+4iFqIQIZka189tx1BQLOp0Skc=
 github.com/coder/gpgkms v0.2.1 h1:pYNsW4cCT28H11Wkb3FNpd7ljYaQlHqt7k3hBLOTPZ4=
 github.com/coder/gpgkms v0.2.1/go.mod h1:Kx5c1B1xARHMBAOcr3eoTRLWdksEY0S6TGfwqAGlaZs=
-github.com/coder/guts v1.7.0 h1:TaZ/PR9wgN8dlbcckaWV1MxkkuEFZRwSRwBBEm8dYXs=
-github.com/coder/guts v1.7.0/go.mod h1:30SShdvpmsauNlsNjECRB5AppScjYk08rf2ZVpH3MFg=
+github.com/coder/guts v1.8.0 h1:wTR4mrJ3K4/c0R5H7JYBRGZFUpT0UkJ6hC5JfAIC/nA=
+github.com/coder/guts v1.8.0/go.mod h1:VAC7GjXGIoM747tMmabVQHTzb/ZtAQxGaFCiZE9g/C4=
 github.com/coder/gvisor v0.0.0-20261204210234-8896feedc995 h1:Z6LBCnO0Rt3jPehybBI7a1qXhlqI62Ol4flwr8VVuFs=
 github.com/coder/gvisor v0.0.0-20261204210234-8896feedc995/go.mod h1:sxc3Uvk/vHcd3tj7/DHVBoR5wvWT/MmRq2pj7HRJnwU=
 github.com/coder/openai-go/v3 v3.0.0-20260810175933-92b5addb22d2 h1:84CQp2XsKlhthzgSmAJXJCYqOu3eHS/CWPSDTNFdY24=
